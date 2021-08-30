@@ -9,3 +9,7 @@ Project Timeline:
 * October 2021-January 2022 - Ruby on Rails back end and Vue Js front end are created with functionality mirroring user stories for MVP
 * February 2022 - Integration and User testing for MVP are completed
 * March 2022-June 2022 - MVP is iterated on, improvements are made
+
+How can you help?
+- Reach out to food.rescue.robot@gmail.com with questions or if you would like to volunteer!
+
