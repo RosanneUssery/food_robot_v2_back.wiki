@@ -4,7 +4,7 @@ This is a new repo intended for the back-end infrastructure for the new and impr
 
 FRv2 is intended to be its replacement with fresh user stories from the volunteers who use the current application. Our goal is to build and maintain it to be a resource they can use for many years to come. We will be using Ruby on Rails and Vue JS to create this new project. 
 
-Project Timeline:
+Proposed Project Timeline:
 * September 2021 - User stories gathered, repos initialized and infrastructure is set up
 * October 2021-January 2022 - Ruby on Rails back end and Vue Js front end are created with functionality mirroring user stories for MVP
 * February 2022 - Integration and User testing for MVP are completed
